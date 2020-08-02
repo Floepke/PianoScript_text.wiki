@@ -3,4 +3,4 @@ PianoScript is a 100% one-way music notation. What we mean by that is that there
 
 In this wiki, we will explain every detail about PianoScript and how it works. PianoScript is still in development which means that we can still improve the musical language. If you like(after reading this wiki of course) to puzzle with us you are welcome to do so.
 
-![PianoScript example:](https://pasteboard.co/JkwbdY8.png)
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/master/PianoScript%20example.png" width="800" />

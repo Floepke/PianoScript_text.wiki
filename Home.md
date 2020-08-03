@@ -3,18 +3,19 @@ PianoScript is a 100% one-way music notation. What we mean by that is that there
 
 In this wiki, we will explain every detail about PianoScript and how it works. PianoScript is still in development which means that we can still improve the musical language. If you like(after reading this wiki of course) to puzzle with us you are more than welcome to do so!
 
-## PianoScript example
-
-<img src="https://github.com/Floepke/PianoScript/blob/master/example001.png" width="800" />
-
+## How does it work?
 ### pitch
-The staff is basically a miniature piano keyboard drawn as staff. The lines do mean the black keys, it are groups of two and three lines. On top and in between are the piano notes written as circles. The fill of the note is the same as the color of the piano key. A note consists of a notehead and a stem that points in the direction of the hand you have to use to play the note.
+The staff is basically a miniature piano keyboard drawn as staff.
 
-### time signature
-These are four bars of music written in 4/4 but we guess you already knew that. The time-signature is written using roman numerals so we can't get confused by the bar numbers. They point out the beats. Later on, we talk more on the time signature.
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/PianoScript%20Staff.png" width="200" />
 
-### key signature
-There is not a graphical way(right now) to express the key the music is in. But it can be displayed as text.
+The lines are the black keys, it is groups of two and three lines. On and in between the lines are the piano notes written as circles. The fill of the note is the same as the color of the piano key. A note consists of a notehead and a stem that points in the direction of the hand you have to use to play the note and is in this case, the right hand.
+
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/PianoScript%20e-f.png" width="200" />
+
+The c#-d# and f#-g#-a# lines distance is 1.5 notehead height. In this way, the interval distances are equal. The figure shows hoe we can display an e and f inside a chord. But what do we do if a c and db are in the same chord?
+
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/c-db.png" width="200" />
 
 ### rhythm
 rhythm is expressed in distances. think of it as a piano-roll editor view. To help reading the rhythm PianoScript uses a grid. There are two layers:
@@ -27,3 +28,9 @@ There is more to tackle about rhythm. In the 'pitch' section we told you already
 ![pianola roll](https://www.pianola.co.nz/public/assets/img/aeolian_roll.jpg)
 
 This is an old piano-roll for a pianola and we took a lot of inspiration by looking at these rolls. The holes are there to let the mechanic know the key is still pressed. In PianoScript we draw a big dot to let you know the key is still pressed. In bar one there are two of those dots. They are displayed when a note of the same hand is still sounding. We have to mention that the already existing klavarskribo notation shares the same principle. Therefore we know this system is working very well.
+
+### time signature
+These are four bars of music written in 4/4 but we guess you already knew that. The time-signature is written using roman-numerals so we can't get confused by the bar numbers. They point out the beats and we can write '4/4' if we want to clarify the time signature.
+
+### key signature
+There is not a graphical way(right now) to express the key the music is in. But it can be displayed as text.

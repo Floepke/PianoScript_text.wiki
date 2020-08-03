@@ -3,21 +3,36 @@ PianoScript is a 100% one-way music notation. What we mean by that is that there
 
 In this wiki, we will explain every detail about PianoScript and how it works. PianoScript is still in development which means that we can still improve the musical language. If you like(after reading this wiki of course) to puzzle with us you are more than welcome to do so!
 
-## How does it work?
+___
+
 ### pitch
-The staff is basically a miniature piano keyboard drawn as staff.
+We display pitch like this:
 
 <img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/PianoScript%20Staff.png" width="200" />
 
 The lines are the black keys, it is groups of two and three lines. On and in between the lines are the piano notes written as circles. The fill of the note is the same as the color of the piano key. A note consists of a notehead and a stem that points in the direction of the hand you have to use to play the note and is in this case, the right hand.
 
+### chords
+
 <img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/PianoScript%20e-f.png" width="200" />
 
 The c#-d# and f#-g#-a# lines distance is 1.5 notehead height. In this way, the interval distances are equal. The figure shows hoe we can display an e and f inside a chord. But what do we do if a c and db are in the same chord?
 
+### intervals
+
+If a black and white key next to each other is played at the same time we draw them like this:
+
 <img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/c-db.png" width="200" />
 
+The stem is the position of both notes.
+___
+
 ### rhythm
+
+At this point you are ready to see your first PianoScript example bar:
+
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/first%20bars.png" width="700" />
+
 rhythm is expressed in distances. think of it as a piano-roll editor view. To help reading the rhythm PianoScript uses a grid. There are two layers:
 * Layer one is displaying the beats of the time signature. It consists of grey(#e3e3e3) and white rectangles which are 'behind' the staff.
 * Layer two is a subdivision of layer one and is displayed as grey(#bcbcbb) and white lines. Inverted from layer one. They are only displayed if a note is off-grid in layer one(in the example in bar two is one 'layer 2' grid-line).

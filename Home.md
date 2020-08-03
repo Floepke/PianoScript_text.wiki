@@ -25,18 +25,22 @@ If a black and white key next to each other is played at the same time we draw t
 <img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/c-db.png" width="200" />
 
 The stem is the position of both notes.
+
+### clef
+
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/staff.png" wifth="200" />
+
 ___
 
 ### rhythm
 
 At this point you are ready to see your first PianoScript example bar:
 
-<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/first%20bars.png" width="700" />
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/first%20bars.png" width="600" />
 
 rhythm is expressed in distances. think of it as a piano-roll editor view. To help reading the rhythm PianoScript uses a grid. There are two layers:
-* Layer one is displaying the beats of the time signature. It consists of grey(#e3e3e3) and white rectangles which are 'behind' the staff.
-* Layer two is a subdivision of layer one and is displayed as grey(#bcbcbb) and white lines. Inverted from layer one. They are only displayed if a note is off-grid in layer one(in the example in bar two is one 'layer 2' grid-line).
-If we were drawing piano-roll-editor-style we wouldn't be able to read the music when there were 'clusters' of notes or overlapping notes.
+1. is displaying the beats of the time signature. It consists of grey(#e3e3e3) and white rectangles which are 'behind' the staff.
+2. is a subdivision of layer one and is displayed as grey(#bcbcbb) and white lines. Inverted from layer one. They are only displayed if a note is off-grid in layer one(in the example in bar two is one 'layer 2' grid-line).
 
 There is more to tackle about rhythm. In the 'pitch' section we told you already about the direction of the stem. This means there can only be two voices if we compare it to traditional music notation. take a look at this picture:
 

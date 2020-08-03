@@ -26,30 +26,32 @@ If a black and white key next to each other is played at the same time we draw t
 
 The stem is the position of both notes.
 
-### clef
+___
 
-<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/staff.png" wifth="200" />
+### clef/staff
+
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/staff.png" width="200" />
+
+Above you see a PianoScript staff which has always a clef. That's the dashed c#-d# lines and where the central c is positioned on the staff. So the notes in the staff are 'c#4 or db4' and 'c3'. 
 
 ___
 
 ### rhythm
 
-At this point you are ready to see your first PianoScript example bar:
-
-<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/first%20bars.png" width="600" />
-
 rhythm is expressed in distances. think of it as a piano-roll editor view. To help reading the rhythm PianoScript uses a grid. There are two layers:
 1. is displaying the beats of the time signature. It consists of grey(#e3e3e3) and white rectangles which are 'behind' the staff.
 2. is a subdivision of layer one and is displayed as grey(#bcbcbb) and white lines. Inverted from layer one. They are only displayed if a note is off-grid in layer one(in the example in bar two is one 'layer 2' grid-line).
+
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/play/wiki%20images/first%20bars.png" width="600" />
 
 There is more to tackle about rhythm. In the 'pitch' section we told you already about the direction of the stem. This means there can only be two voices if we compare it to traditional music notation. take a look at this picture:
 
 ![pianola roll](https://www.pianola.co.nz/public/assets/img/aeolian_roll.jpg)
 
-This is an old piano-roll for a pianola and we took a lot of inspiration by looking at these rolls. The holes are there to let the mechanic know the key is still pressed. In PianoScript we draw a big dot to let you know the key is still pressed. In bar one there are two of those dots. They are displayed when a note of the same hand is still sounding. We have to mention that the already existing klavarskribo notation shares the same principle. Therefore we know this system is working very well.
+This is an old piano-roll for a pianola and we took a lot of inspiration by looking at these rolls. The holes are there to let the mechanic know the key is still pressed. In PianoScript we draw a big dot to let you know the key is still pressed. They are displayed when a note of the same hand is still sounding. We have to mention that the already existing klavarskribo notation shares the same principle.
 
 ### time signature
-These are four bars of music written in 4/4 but we guess you already knew that. The time-signature is written using roman-numerals so we can't get confused by the bar numbers. They point out the beats and we can write '4/4' if we want to clarify the time signature.
+The four bars of music is written in 4/4 but we guess you already knew that. The time-signature is written using roman-numerals so we can't get confused by the bar numbering. They point out the beats and we can write '4/4' if we want to clarify the time signature.
 
 ### key signature
-There is not a graphical way(right now) to express the key the music is in. But it can be displayed as text.
+There is not a graphical way(right now) to express the key the music is in. Although it is not necessary to be able to play, we can express the key-signature in text. Like 'e-major' for example.

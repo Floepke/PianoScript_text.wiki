@@ -32,7 +32,7 @@ ___
 
 <img src="https://raw.githubusercontent.com/Floepke/PianoScript/master/wiki%20images/staff.png" width="200" />
 
-Above you see a PianoScript staff which has always a clef. That's the dashed c#-d# lines and where the central c is positioned on the staff. So the notes in the staff are 'c#4 or db4' and 'c3'. 
+Above you see a PianoScript staff which has always a clef. That's the dashed c#-d# lines and where the central c is positioned on the staff and is where octave 4 starts. So the notes in the staff are 'c#4 or db4' and 'c3'. Remember the dashed lines like: 'the central c lines'.
 
 ___
 

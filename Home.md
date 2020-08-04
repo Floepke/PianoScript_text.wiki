@@ -6,7 +6,7 @@ In this wiki, we will explain every detail about PianoScript and how it works. P
 ___
 
 ### pitch
-We display pitch like this:w
+We display pitch like this:
 
 <img src="https://raw.githubusercontent.com/Floepke/PianoScript/master/wiki%20images/wiki%20staff.png" width="200" />
 
@@ -28,7 +28,7 @@ ___
 
 ### clef
 
-<img src="https://raw.githubusercontent.com/Floepke/PianoScript/master/wiki%20images/wiki%20clef.png" width="400" />
+<img src="https://raw.githubusercontent.com/Floepke/PianoScript/master/wiki%20images/wiki%20cleff.png" width="400" />
 
 This is a PianoScript staff which has always a clef. That's the dashed c#-d# lines and where the central c is positioned on the staff and is where octave 4 starts. So the notes in the staff are 'c#4 or db4' and 'c3'. Remember the dashed lines like: 'the central c lines'.
 
@@ -51,6 +51,8 @@ This is an old piano-roll for a pianola and we took a lot of inspiration by look
 ### time signature
 
 <img src="https://raw.githubusercontent.com/Floepke/PianoScript/master/wiki%20images/wiki%20time%20signature.png" width="600" />
+
+These are three possible options in displaying a group of three beats in PianoScript. 
 
 The four bars of music is written in 4/4 but we guess you already knew that. The time-signature is written using roman-numerals so we can't get confused by the bar numbering. They point out the beats and we can write '4/4' if we want to clarify the time signature. The common time signatures like 2/4, 4/4, 3/4, 6/8, do have their own identity. 2/4, for example, has a ['ta' ta] or [ta 'ta'] pattern and 4/4 has [Ta ta 'ta' ta]. 6/8 can be divided into groups of three and in groups of two. 
 
